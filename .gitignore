@@ -1,0 +1,62 @@
+# 临时文件
+*.tmp
+*.temp
+*.log
+*.pid
+*.swp
+*.swo
+
+# 配置文件（不包含敏感信息）
+config.json
+.env
+.secrets
+*.key
+*.pem
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 构建产物
+dist/
+build/
+*.o
+*.so
+*.dll
+
+# 测试文件
+test_output/
+coverage/
+*.coverage
+
+# 音频文件（临时生成）
+*.wav
+*.mp3
+*.ogg
+
+# 缓存文件
+.cache/
+__pycache__/
+*.pyc
+
+# 文档生成
+_site/
+docs/_build/
+
+# 其他
+node_modules/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
